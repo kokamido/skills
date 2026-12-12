@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "type": "module",
   "pi": {
-    "extensions": ["./extensions/walltime.ts", "./extensions/openai-weekly-limits.ts"]
+    "extensions": ["./extensions/walltime.ts", "./extensions/openai-weekly-limits.ts", "./extensions/persistent.ts"]
   },
   "peerDependencies": {
     "@earendil-works/pi-coding-agent": "*"
